@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Strength Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Set Your Password</h2>
+    <p class="hint">Use at least 8 characters</p>
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password">
+
+    <div class="toggle">
+      <input type="checkbox" id="togglePassword">
+      <label for="togglePassword">Show characters</label>
+    </div>
+
+    <div class="strength-section">
+      <span>Password strength</span>
+      <div class="line">
+        <div id="strengthLine"></div>
+      </div>
+      <p id="status"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
